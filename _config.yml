@@ -725,7 +725,7 @@ gitalk:
   github_id: mmitsuha # GitHub repo owner
   repo: mmitsuha.github.io # Repository name to store issues
   client_id: Ov23liVGnPsAXo0ubWF0 # GitHub Application Client ID
-  client_secret: 1510f0ef2c409d58855a111a2b90572a0676b3f9 # GitHub Application Client Secret
+  client_secret: 063808c00cd799d713c137e22aba7861bfeb8825 # GitHub Application Client Secret
   admin_user: mmitsuha # GitHub repo owner and collaborators, only these guys can initialize gitHub issues
   distraction_free_mode: true # Facebook-like distraction free mode
   # When the official proxy is not available, you can change it to your own proxy address
